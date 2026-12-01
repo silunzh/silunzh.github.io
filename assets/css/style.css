@@ -131,11 +131,11 @@ a:focus {
 }
 
 .profile img {
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 5;
   border-radius: 4px;
   display: block;
   object-fit: cover;
-  object-position: center 25%;
+  object-position: center;
   width: 100%;
 }
 
