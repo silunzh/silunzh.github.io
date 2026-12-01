@@ -131,7 +131,7 @@ a:focus {
 }
 
 .profile img {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 6 / 7;
   border-radius: 4px;
   display: block;
   object-fit: cover;
